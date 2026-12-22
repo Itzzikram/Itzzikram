@@ -398,3 +398,33 @@ Frontend developer for hire · React and Next.js development · landing page and
 </sub>
 
 </div>
+
+---
+
+## 🏆 Detailed GitHub Profile
+
+<div align="center">
+  
+  <p>Comprehensive breakdown of my GitHub profile, repositories, and coding activity.</p>
+  
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=itzzikram&theme=github_dark" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=itzzikram&theme=github_dark" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=itzzikram&theme=github_dark" alt="Most Commit Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=itzzikram&theme=github_dark" alt="Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=itzzikram&theme=github_dark&utcOffset=6" alt="Productive Time" />
+  
+</div>
+
+---
+
+## 💻 Programming Languages
+
+<div align="center">
+  
+  <p>Languages I use most frequently in my projects and contributions.</p>
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itzzikram&langs_count=10&show_icons=true&locale=en&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Most Used Languages" />
+  
+</div>
+
+
